@@ -1,36 +1,123 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#  Dashboard UI – Next.js + Tailwind CSS
 
-## Getting Started
+This project is a **dashboard UI implementation** based on a provided Figma design as part of an assessment.
 
-First, run the development server:
+The main objective was to **replicate the design accurately** while keeping the code **clean, reusable, and scalable** using modern frontend practices.
+
+---
+
+##  Tech Stack
+
+* **Next.js (App Router)**
+* **React.js**
+* **Tailwind CSS**
+* **JavaScript / TypeScript**
+
+---
+
+##  Features
+
+*  Clean dashboard layout with sidebar navigation
+*  Dynamic greeting section with motivational quote
+*  Today's Focus (task tracking UI with status indicators)
+*  Career Roadmap with progress tracking
+*  Mood & Recommendation section
+*  Mind Gym (focus & relaxation exercises)
+*  Skills Progress with visual progress bars
+*  Reusable component-based architecture
+
+---
+
+## Project Structure
+
+```
+app/
+ ├── dashboard/
+ │   ├── components/
+ │   │   ├── greetingHeader/
+ │   │   ├── todaysfocus/
+ │   │   ├── careerRoadmapStrip/
+ │   │   ├── MindGym/
+ │   │   ├── skillProgress/
+ │   │   └── ...
+ ├── page.tsx
+```
+
+---
+
+##  Getting Started
+
+### 1. Clone or extract the project
+
+If you received a ZIP file, extract it and open in your code editor.
+
+---
+
+### 2. Install dependencies
+.
+```bash
+npm install
+```
+
+---
+
+### 3. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 4. Open in browser
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+http://localhost:3000
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+##  Important Notes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* This project is currently **optimized for desktop view only**
+* Responsiveness can be added as a future improvement
+* All data used is **static (UI-focused implementation)**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Development Approach
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Focused on **pixel-perfect UI implementation**
+* Used **CSS Grid and Flexbox** for layout structure
+* Built **modular and reusable components**
+* Maintained **consistent spacing, colors, and typography**
+* Followed clean and readable code practices
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📹 Demo Video
+
+
+
+```
+https://www.loom.com/share/39d0222aa128405dae9a1f61c43c1e5a
+```
+
+---
+
+
+
+## Author
+
+**Pranjal Takkar**
+
+---
+
+## Notes for Reviewer
+
+* The implementation focuses on UI accuracy and structure
+* Code is organized for scalability and future enhancements
+* Happy to walk through the code if needed
+
+
+
